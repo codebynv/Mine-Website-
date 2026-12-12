@@ -219,3 +219,7 @@ This project experiments with presenting creative work through motion, sound, in
 ⭐ If you like the project, explore the repository and the work behind it.
 
 </div>
+
+## Media and responsive review checklist
+
+Before publishing portfolio changes, review the experience at desktop and mobile widths. Confirm that each video and audio file resolves from its documented relative path, playback controls remain usable, and the page still works when media is unavailable. Check text contrast over dark backgrounds, visible keyboard focus, and whether navigation can be reached without relying on hover.
