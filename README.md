@@ -223,3 +223,14 @@ This project experiments with presenting creative work through motion, sound, in
 ## Media and responsive review checklist
 
 Before publishing portfolio changes, review the experience at desktop and mobile widths. Confirm that each video and audio file resolves from its documented relative path, playback controls remain usable, and the page still works when media is unavailable. Check text contrast over dark backgrounds, visible keyboard focus, and whether navigation can be reached without relying on hover.
+
+## Portfolio publishing and media optimization
+
+Before adding a new edit to the portfolio, review the media as part of the page experience:
+
+- Export video at a resolution and bitrate appropriate for its displayed size.
+- Prefer compressed web-friendly formats and avoid loading multiple large videos before the visitor requests playback.
+- Provide a poster image so the layout remains understandable before a video starts.
+- Use descriptive project titles and short context so visitors understand the editing goal.
+- Check that audio does not start unexpectedly and that controls remain usable on touch screens.
+- Recheck page loading on a slower connection after adding large media assets.
