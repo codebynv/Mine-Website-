@@ -234,3 +234,7 @@ Before adding a new edit to the portfolio, review the media as part of the page 
 - Use descriptive project titles and short context so visitors understand the editing goal.
 - Check that audio does not start unexpectedly and that controls remain usable on touch screens.
 - Recheck page loading on a slower connection after adding large media assets.
+
+## Portfolio content quality
+
+For every featured edit, include a clear title, the type of video, the editing techniques demonstrated, and the role you performed. Use representative clips rather than uploading several near-identical versions, and verify that each project link opens the intended media.
