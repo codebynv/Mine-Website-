@@ -242,3 +242,7 @@ For every featured edit, include a clear title, the type of video, the editing t
 ## Accessible media interaction
 
 Review the portfolio without a mouse: navigate links and controls with the keyboard, confirm focus is visible, and ensure video playback can be paused. Add meaningful alternative text to informative images and avoid using color alone to communicate project status.
+
+## Accessible media interaction
+
+Review the portfolio without a mouse: navigate links and controls with the keyboard, confirm focus is visible, and ensure video playback can be paused. Add meaningful alternative text to informative images and avoid using color alone to communicate project status.
