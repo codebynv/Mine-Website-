@@ -238,3 +238,7 @@ Before adding a new edit to the portfolio, review the media as part of the page 
 ## Portfolio content quality
 
 For every featured edit, include a clear title, the type of video, the editing techniques demonstrated, and the role you performed. Use representative clips rather than uploading several near-identical versions, and verify that each project link opens the intended media.
+
+## Accessible media interaction
+
+Review the portfolio without a mouse: navigate links and controls with the keyboard, confirm focus is visible, and ensure video playback can be paused. Add meaningful alternative text to informative images and avoid using color alone to communicate project status.
