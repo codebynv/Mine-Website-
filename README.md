@@ -246,3 +246,7 @@ Review the portfolio without a mouse: navigate links and controls with the keybo
 ## Accessible media interaction
 
 Review the portfolio without a mouse: navigate links and controls with the keyboard, confirm focus is visible, and ensure video playback can be paused. Add meaningful alternative text to informative images and avoid using color alone to communicate project status.
+
+## Portfolio performance review
+
+Review page performance after adding media: avoid unnecessary autoplay, defer off-screen content where practical, and provide lightweight poster assets. Check the page on a constrained connection and confirm that the main portfolio information appears before large media finishes loading.
