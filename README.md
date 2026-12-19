@@ -250,3 +250,14 @@ Review the portfolio without a mouse: navigate links and controls with the keybo
 ## Portfolio performance review
 
 Review page performance after adding media: avoid unnecessary autoplay, defer off-screen content where practical, and provide lightweight poster assets. Check the page on a constrained connection and confirm that the main portfolio information appears before large media finishes loading.
+
+## Media asset publishing checklist
+
+Before adding a video, thumbnail, or audio sample to the portfolio:
+
+- Confirm that the asset is intended for public display and that publishing rights are clear.
+- Use descriptive filenames so media can be identified without opening it.
+- Provide meaningful alternative text for informative images.
+- Check that poster images and previews communicate the work even before playback.
+- Keep large source exports outside the deployed site when a compressed presentation copy is sufficient.
+- Recheck each media item on a narrow screen and with playback controls available.
