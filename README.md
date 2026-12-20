@@ -261,3 +261,14 @@ Before adding a video, thumbnail, or audio sample to the portfolio:
 - Check that poster images and previews communicate the work even before playback.
 - Keep large source exports outside the deployed site when a compressed presentation copy is sufficient.
 - Recheck each media item on a narrow screen and with playback controls available.
+
+## Keyboard navigation review
+
+Review the portfolio without relying on a mouse:
+
+- Move through links and controls using `Tab` and `Shift + Tab`.
+- Confirm the focused element has a visible focus indicator.
+- Check that navigation order follows the visual reading order.
+- Ensure interactive reel or media controls can be reached and operated from the keyboard.
+- Use meaningful link text so destinations are understandable out of context.
+- Verify that opening and closing any overlay does not trap keyboard focus unexpectedly.
