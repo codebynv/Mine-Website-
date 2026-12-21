@@ -272,3 +272,14 @@ Review the portfolio without relying on a mouse:
 - Ensure interactive reel or media controls can be reached and operated from the keyboard.
 - Use meaningful link text so destinations are understandable out of context.
 - Verify that opening and closing any overlay does not trap keyboard focus unexpectedly.
+
+## Responsive layout inspection
+
+Check portfolio sections at representative viewport widths:
+
+- Inspect the page at a narrow phone width, a tablet width, and a desktop width.
+- Look for horizontal overflow, clipped text, and media that exceeds its container.
+- Confirm navigation remains usable when the available width is limited.
+- Check that video previews preserve a sensible aspect ratio.
+- Ensure calls to action remain visible without overlapping other content.
+- Record the viewport and section whenever a layout issue is found.
