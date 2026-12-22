@@ -283,3 +283,8 @@ Check portfolio sections at representative viewport widths:
 - Check that video previews preserve a sensible aspect ratio.
 - Ensure calls to action remain visible without overlapping other content.
 - Record the viewport and section whenever a layout issue is found.
+
+
+## Search Engine Metadata Review
+
+Review each public page for a unique title, concise meta description, canonical URL, and meaningful heading hierarchy. Confirm that social preview metadata matches the page content. Avoid duplicate titles and descriptions, and ensure metadata is rendered in the initial HTML where practical.
