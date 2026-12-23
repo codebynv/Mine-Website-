@@ -288,3 +288,8 @@ Check portfolio sections at representative viewport widths:
 ## Search Engine Metadata Review
 
 Review each public page for a unique title, concise meta description, canonical URL, and meaningful heading hierarchy. Confirm that social preview metadata matches the page content. Avoid duplicate titles and descriptions, and ensure metadata is rendered in the initial HTML where practical.
+
+
+## Image Performance Checklist
+
+Use appropriately sized image assets instead of serving oversized originals to every viewport. Prefer modern compressed formats where supported, provide intrinsic width and height to reduce layout shifts, and use lazy loading for below-the-fold images. Keep important above-the-fold imagery readily available.
