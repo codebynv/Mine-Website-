@@ -293,3 +293,8 @@ Review each public page for a unique title, concise meta description, canonical 
 ## Image Performance Checklist
 
 Use appropriately sized image assets instead of serving oversized originals to every viewport. Prefer modern compressed formats where supported, provide intrinsic width and height to reduce layout shifts, and use lazy loading for below-the-fold images. Keep important above-the-fold imagery readily available.
+
+
+## Semantic HTML Structure Review
+
+Use semantic elements such as `header`, `nav`, `main`, `section`, and `footer` according to their meaning. Keep heading levels in a logical hierarchy, provide descriptive link text, and use buttons for actions rather than clickable generic containers. Check keyboard navigation and screen-reader landmarks on the main pages.
