@@ -298,3 +298,8 @@ Use appropriately sized image assets instead of serving oversized originals to e
 ## Semantic HTML Structure Review
 
 Use semantic elements such as `header`, `nav`, `main`, `section`, and `footer` according to their meaning. Keep heading levels in a logical hierarchy, provide descriptive link text, and use buttons for actions rather than clickable generic containers. Check keyboard navigation and screen-reader landmarks on the main pages.
+
+
+## Reduced-Motion Support
+
+Respect the `prefers-reduced-motion` setting for non-essential animations and transitions. Keep content and controls understandable without motion, and avoid making animation the only way to communicate state. Verify the experience with reduced motion enabled as well as with the default browser setting.
