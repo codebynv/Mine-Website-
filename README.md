@@ -303,3 +303,8 @@ Use semantic elements such as `header`, `nav`, `main`, `section`, and `footer` a
 ## Reduced-Motion Support
 
 Respect the `prefers-reduced-motion` setting for non-essential animations and transitions. Keep content and controls understandable without motion, and avoid making animation the only way to communicate state. Verify the experience with reduced motion enabled as well as with the default browser setting.
+
+
+## Keyboard Focus Visibility
+
+Ensure every interactive element has a visible focus state when reached by keyboard. Check navigation links, project cards, contact controls, and modal actions in tab order. Do not remove the browser outline unless it is replaced with a clear, sufficiently contrasting indicator.
