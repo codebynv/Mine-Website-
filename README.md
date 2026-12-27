@@ -308,3 +308,8 @@ Respect the `prefers-reduced-motion` setting for non-essential animations and tr
 ## Keyboard Focus Visibility
 
 Ensure every interactive element has a visible focus state when reached by keyboard. Check navigation links, project cards, contact controls, and modal actions in tab order. Do not remove the browser outline unless it is replaced with a clear, sufficiently contrasting indicator.
+
+
+## Contact Form Validation Experience
+
+Validate required fields and input formats before submission, but explain errors beside the relevant controls. Preserve valid user-entered values when a correction is needed, provide a clear submission state, and confirm success only after the request completes. Check the form using keyboard navigation as well as pointer input.
