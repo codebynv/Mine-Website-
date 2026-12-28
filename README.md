@@ -313,3 +313,8 @@ Ensure every interactive element has a visible focus state when reached by keybo
 ## Contact Form Validation Experience
 
 Validate required fields and input formats before submission, but explain errors beside the relevant controls. Preserve valid user-entered values when a correction is needed, provide a clear submission state, and confirm success only after the request completes. Check the form using keyboard navigation as well as pointer input.
+
+
+## Sitemap and Robots Consistency
+
+Keep the XML sitemap limited to canonical pages that should be discoverable by search engines. Ensure `robots.txt` does not unintentionally block those pages or essential assets, and remove outdated URLs after page changes. Validate both files after deployment and check that sitemap entries return successful responses.
