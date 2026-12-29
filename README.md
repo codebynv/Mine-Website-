@@ -318,3 +318,8 @@ Validate required fields and input formats before submission, but explain errors
 ## Sitemap and Robots Consistency
 
 Keep the XML sitemap limited to canonical pages that should be discoverable by search engines. Ensure `robots.txt` does not unintentionally block those pages or essential assets, and remove outdated URLs after page changes. Validate both files after deployment and check that sitemap entries return successful responses.
+
+
+## External Link Handling
+
+Make external destinations clear to visitors and ensure links have descriptive text that explains where they lead. For links that open a new tab, use safe `rel` attributes such as `noopener` where appropriate. Check that social, portfolio, and contact destinations resolve correctly and do not point to obsolete profiles.
