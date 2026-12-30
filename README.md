@@ -323,3 +323,8 @@ Keep the XML sitemap limited to canonical pages that should be discoverable by s
 ## External Link Handling
 
 Make external destinations clear to visitors and ensure links have descriptive text that explains where they lead. For links that open a new tab, use safe `rel` attributes such as `noopener` where appropriate. Check that social, portfolio, and contact destinations resolve correctly and do not point to obsolete profiles.
+
+
+## Image Alternative Text Review
+
+Write concise alternative text for informative project images so their purpose is available to screen-reader users. Use empty alternative text for purely decorative imagery, avoid repeating nearby captions, and ensure linked images communicate the destination or action. Review the portfolio with images disabled to check that important context is not lost.
