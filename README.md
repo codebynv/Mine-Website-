@@ -328,3 +328,8 @@ Make external destinations clear to visitors and ensure links have descriptive t
 ## Image Alternative Text Review
 
 Write concise alternative text for informative project images so their purpose is available to screen-reader users. Use empty alternative text for purely decorative imagery, avoid repeating nearby captions, and ensure linked images communicate the destination or action. Review the portfolio with images disabled to check that important context is not lost.
+
+
+## Responsive Navigation Behavior
+
+Check that the navigation remains usable at narrow viewport widths and high zoom levels. Keep all destinations reachable without horizontal scrolling, expose the expanded or collapsed state to assistive technology, and ensure keyboard users can open and close the menu. Verify that resizing does not leave the page in an inconsistent navigation state.
