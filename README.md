@@ -333,3 +333,8 @@ Write concise alternative text for informative project images so their purpose i
 ## Responsive Navigation Behavior
 
 Check that the navigation remains usable at narrow viewport widths and high zoom levels. Keep all destinations reachable without horizontal scrolling, expose the expanded or collapsed state to assistive technology, and ensure keyboard users can open and close the menu. Verify that resizing does not leave the page in an inconsistent navigation state.
+
+
+## Form Submission Spam Protection
+
+Protect public contact forms with layered validation and rate limiting rather than relying on a visible challenge alone. Reject malformed requests on the server, provide accessible feedback to legitimate visitors, and avoid exposing internal validation rules. Monitor abuse without retaining unnecessary personal information.
