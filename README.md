@@ -338,3 +338,8 @@ Check that the navigation remains usable at narrow viewport widths and high zoom
 ## Form Submission Spam Protection
 
 Protect public contact forms with layered validation and rate limiting rather than relying on a visible challenge alone. Reject malformed requests on the server, provide accessible feedback to legitimate visitors, and avoid exposing internal validation rules. Monitor abuse without retaining unnecessary personal information.
+
+
+## Portfolio Performance Budget
+
+Set practical budgets for page weight, image payloads, and loading behavior on the main portfolio routes. Measure performance on representative mobile conditions, prioritize the largest contributors, and recheck after adding media or animation. Keep visual quality intact while avoiding unnecessary scripts and oversized assets.
